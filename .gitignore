@@ -1,0 +1,17 @@
+train_loss_curve.png
+DDPM(generation)-final.ipynb
+
+trained_models/
+
+data/*.mat
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.env
+.venv/
+env/
+venv/
+.vscode/
